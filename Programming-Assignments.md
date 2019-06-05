@@ -6,8 +6,7 @@
 6. Hoisting
 7. Arrow Functions
 8. Difference between functions and object
-9. Type Conversion
-10. NaN
-11. Create stack
+9. NaN
+10. Create stack
 
 
